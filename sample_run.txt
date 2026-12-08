@@ -1,0 +1,21 @@
+﻿$ python scraper.py
+Fetching page 1: https://quotes.toscrape.com/
+Fetching page 2: https://quotes.toscrape.com/page/2/
+Fetching page 3: https://quotes.toscrape.com/page/3/
+Fetching page 4: https://quotes.toscrape.com/page/4/
+Fetching page 5: https://quotes.toscrape.com/page/5/
+Fetching page 6: https://quotes.toscrape.com/page/6/
+Fetching page 7: https://quotes.toscrape.com/page/7/
+Fetching page 8: https://quotes.toscrape.com/page/8/
+Fetching page 9: https://quotes.toscrape.com/page/9/
+Fetching page 10: https://quotes.toscrape.com/page/10/
+
+Saved 100 quotes to quotes.json and quotes.txt.
+
+=== Scraping Summary ===
+Total quotes saved: 100
+Unique authors:     50
+Unique tags:        137
+Most quoted author: Albert Einstein (10 quotes)
+Most common tag:    love (14 occurrences)
+
